@@ -1,0 +1,57 @@
+{
+  "config": {
+    "max_group_size": 1000,
+    "grid_cell_size": 0.5,
+    "avg_coord_keep_range": {
+      "lat": [
+        -90.0,
+        90.0
+      ],
+      "lon": [
+        -180.0,
+        180.0
+      ]
+    }
+  },
+  "graph_stats": {
+    "node_count": 196591,
+    "input_edge_count": 1900654,
+    "directed_edge_count": 1900654,
+    "avg_degree": 9.668062118815206,
+    "max_degree": 14730,
+    "min_degree": 1
+  },
+  "group_stats": {
+    "count": 21819,
+    "avg": 4.4938814794445205,
+    "max": 278,
+    "min": 2,
+    "median": 2,
+    "single_user_group_count": 0,
+    "forced_single_user_group_count": 0
+  },
+  "grid_stats": {
+    "count": 9972,
+    "avg": 10.736863217007622,
+    "max": 2869,
+    "min": 1,
+    "median": 2.0
+  },
+  "location_stats": {
+    "coordinate_bounds": {
+      "min_lat": -45.956766766714296,
+      "max_lat": 70.14271715000001,
+      "min_lon": -159.44949715909604,
+      "max_lon": 176.25016271249999
+    },
+    "total_users_seen_in_checkins": 107092,
+    "users_with_any_valid_coordinate": 107069,
+    "users_with_only_invalid_zero_coordinates": 23,
+    "users_with_average_coordinate_kept_for_grid_group_plot": 107068,
+    "users_removed_from_grid_group_plot_due_to_avg_coord_out_of_range": 1
+  },
+  "cleanup_stats": {
+    "removed_singleton_group_count": 9016,
+    "removed_singleton_user_count": 9016
+  }
+}

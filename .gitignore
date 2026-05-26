@@ -1,0 +1,10 @@
+main.exe
+src/*.o
+src/*.gcda
+src/*.gcno
+debug_run.txt
+exact_score_avg_report.md
+latest_run_output*.txt
+Dataset/
+preprocess_output.rar
+.vscode/
