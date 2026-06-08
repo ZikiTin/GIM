@@ -232,3 +232,8 @@ If someone wants to re-run the md experiment, they can replace the mainline file
 - `variant/src/score_update.c`
 
 then rebuild and run the program.
+
+For a short replay guide and a one-command PowerShell copy script, see:
+
+- `HOW_TO_REPLAY.md`
+- `apply_variant.ps1`
